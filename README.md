@@ -30,7 +30,7 @@ For additional examples and API documentation, see [Usage Documentation](docs/us
 
 ## Manual Integration
 
-Download [bitkit.h](https://github.com/DanielArndt0/bitkit/blob/main/include/bitkit.h) from the repository and add it to your project's include directory.
+Download [bitkit.h](https://github.com/ccl-libs/bitkit/blob/main/include/bitkit.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "bitkit.h"`. No additional dependencies or separate compilation are required.
 
@@ -45,7 +45,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     bitkit
-    GIT_REPOSITORY https://github.com/DanielArndt0/bitkit.git
+    GIT_REPOSITORY https://github.com/ccl-libs/bitkit.git
     GIT_TAG v1.0.0
 )
 
